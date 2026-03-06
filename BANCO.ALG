@@ -1,6 +1,4 @@
 Algoritmo "banco"
-// Disciplina   : [Linguagem e Lógica de Programação] 
-// Professor   : Antonio Carlos Nicolodi 
 var
    valorFinal , saque : real
    nome , nome1 , senha1 , senha : caractere
